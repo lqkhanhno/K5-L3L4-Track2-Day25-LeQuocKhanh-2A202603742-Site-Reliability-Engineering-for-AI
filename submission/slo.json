@@ -1,5 +1,5 @@
 {
-  "_doc": "SLO cho agent CSKH. Sửa giá trị và giải thích trong REPORT.md (Phần A).",
+  "_doc": "SLO cho agent CSKH trong 30 ngày. TTFT được tính trên request thành công.",
   "service": "cskh-agent-gateway",
   "ttft_p95_ms": 800,
   "availability": 0.99,
